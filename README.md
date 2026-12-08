@@ -8,6 +8,8 @@ O App de Entrevista foi criado com o objetivo de oferecer uma experiência prát
 
 Com uma interface intuitiva, a aplicação conduz o usuário por uma sequência de perguntas e permite registrar respostas para posterior análise.
 
+Endereço do projeto: https://treino-de-entrevista-2738.ai.studio/
+
 🚀 Funcionalidades
 ✅ Simulação de entrevistas em tempo real
 ✅ Perguntas técnicas e comportamentais
