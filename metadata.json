@@ -1,0 +1,6 @@
+{
+  "name": "Treino de Entrevista",
+  "description": "Gere as 5 perguntas mais prováveis para qualquer vaga com dicas curtas de resposta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
